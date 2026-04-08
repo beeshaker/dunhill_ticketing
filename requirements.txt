@@ -1,0 +1,17 @@
+streamlit
+bcrypt
+SQLAlchemy
+pandas
+python-dotenv
+requests
+mysql-connector-python
+flask
+logging
+pandastable
+uuid
+datetime
+streamlit-timeline
+streamlit-option-menu
+streamlit-autorefresh
+reportlab
+qrcode[pil]
